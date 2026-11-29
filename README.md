@@ -4,7 +4,7 @@
 Email Me 👉 ✉️ braahimow@gmail.com For Collaboration/cool Project . 😊😊
 
 - 🔭 ** I’m not currently working
-- 🌱 **🌱 I’m currently learning: reactNative
+- 🌱 **🌱 I’m currently learning: reactNative 
 - 👯 **I’m looking to collaborate on: maalmo 
 - 🤔 **looking customers to improve your:**  business | contact me for sure
 - 💬 **Ask me about: Collaboration, Tech Support
